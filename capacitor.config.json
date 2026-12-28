@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.meufinanceiro.app",
+  "appName": "Meu Financeiro",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
